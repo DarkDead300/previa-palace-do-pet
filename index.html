@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prévia | Palace do Pet Copacabana</title>
+<meta name="description" content="Prévia de proposta de site para a Palace do Pet Copacabana. Não é o site oficial.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Prévia | Palace do Pet Copacabana">
+<meta property="og:description" content="Prévia de proposta, não é o site oficial.">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#1f6b84;
+    --teal-dark:#14495c;
+    --coral:#d9667a;
+    --cream:#fbf5ef;
+    --rose:#f4dfe0;
+    --ink:#17323d;
+    --muted:#52666f;
+    --line:#e4d9d0;
+    --white:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+  img,svg{max-width:100%}
+  a{color:inherit}
+  .serif{font-family:'Fraunces',Georgia,serif}
+  em{font-style:italic;color:var(--coral)}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+
+  .notice{background:var(--ink);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:9px 16px}
+
+  header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand .mark{width:42px;height:42px;border-radius:50%;border:1.5px dashed var(--teal);display:grid;place-items:center;color:var(--teal)}
+  .brand .txt{font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:600;line-height:1;color:var(--ink)}
+  .brand .txt i{color:var(--coral);font-weight:500}
+  .brand small{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.22em;color:var(--muted);margin-top:4px;font-weight:600}
+  nav.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+  nav.links a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+  nav.links a:hover{border-color:var(--coral)}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:15px 24px;border-radius:6px;border:2px solid var(--teal);font-size:16px;transition:.15s}
+  .btn:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:#fff}
+  .btn.small{padding:10px 18px;font-size:15px;background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn.small:hover{background:var(--ink);color:#fff}
+  .tlink{font-weight:600;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px;display:inline-block}
+
+  .eyebrow{font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--coral);text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+  .eyebrow:before{content:"";width:8px;height:8px;background:var(--coral);border-radius:50%}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
+  h1{font-size:clamp(42px,7vw,82px);margin-bottom:22px}
+  h2{font-size:clamp(34px,5vw,54px);margin-bottom:14px}
+  h3{font-size:26px;margin-bottom:8px}
+  p.lead{font-size:19px;color:var(--muted);max-width:460px}
+
+  /* HERO */
+  .hero{padding:56px 0 72px}
+  .hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+  .arch{background:linear-gradient(160deg,#e9b9c0,#c98693);border-radius:300px 300px 18px 18px;padding:34px;position:relative;min-height:440px;display:grid}
+  .ph{border:1.5px dashed rgba(23,50,61,.45);border-radius:260px 260px 10px 10px;background:rgba(255,255,255,.35);display:grid;place-items:center;text-align:center;padding:30px;color:var(--ink)}
+  .ph.sq{border-radius:14px;background:rgba(255,255,255,.5)}
+  .ph svg{width:44px;height:44px;color:var(--teal);margin-bottom:10px}
+  .ph b{font-size:11px;letter-spacing:.2em;display:block}
+  .ph span{font-size:14px;color:var(--muted)}
+  .tag{position:absolute;left:-16px;bottom:28px;background:#fff;padding:12px 16px;border-radius:6px;font-size:14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(23,50,61,.12)}
+  .tag svg{width:24px;height:24px;color:var(--teal)}
+
+  section{padding:80px 0}
+  .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+  .head p{max-width:320px;color:var(--muted)}
+
+  /* COMO COMPRAR */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;position:relative}
+  .card .n{position:absolute;right:22px;top:20px;font-size:13px;color:var(--muted);font-weight:600}
+  .card .ic{width:52px;height:52px;border-radius:50%;background:#dcebef;display:grid;place-items:center;color:var(--teal);margin-bottom:60px}
+  .card .ic svg{width:26px;height:26px}
+  .card p{color:var(--muted)}
+
+  /* PRODUTOS */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .box{background:#efe6dd;border-radius:8px;padding:16px 20px;display:flex;align-items:center;gap:12px;margin:22px 0 26px;font-weight:500}
+  .box svg{width:22px;height:22px;color:var(--teal);flex:none}
+  .blue{background:linear-gradient(160deg,#c3d9e0,#9fbfcb);border-radius:14px 120px 14px 14px;padding:28px;min-height:360px;display:grid}
+
+  /* SOBRE */
+  .about{background:linear-gradient(170deg,var(--teal),#17475a 70%,#1b2f3a);color:#fff}
+  .about .eyebrow{color:#f2b6c0}
+  .about .eyebrow:before{background:#f2b6c0}
+  .about em{color:#f6b8c3}
+  .about .split{align-items:start}
+  .about p{color:#dbe9ee;font-size:19px;margin:18px 0 22px}
+  .about svg.paw{width:34px;height:34px;color:#f6b8c3}
+
+  /* AVALIAÇÃO */
+  .rate{background:var(--rose);padding:60px 0}
+  .rate .in{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+  .score{display:flex;align-items:baseline;gap:14px}
+  .score b{font-family:'Fraunces',serif;font-size:84px;font-weight:500;line-height:1}
+  .score span{color:var(--muted);font-size:15px}
+  .stars{color:#e0a43a;letter-spacing:3px;font-size:20px;margin-bottom:4px}
+
+  /* LOCALIZAÇÃO */
+  .loc{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .info{margin:28px 0 30px;display:grid;gap:22px}
+  .info div{display:flex;gap:14px}
+  .info svg{width:24px;height:24px;color:var(--coral);flex:none;margin-top:3px}
+  .info b{display:block;font-weight:600}
+  .info span{color:var(--muted)}
+  .map{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff;min-height:380px}
+  .map iframe{width:100%;height:420px;border:0;display:block}
+
+  footer{background:var(--teal-dark);color:#fff;padding:50px 0 120px}
+  footer .row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  footer .brand .txt{color:#fff}
+  footer .brand .mark{border-color:#f6b8c3;color:#f6b8c3}
+  footer .brand small{color:#bcd3db}
+  footer p{color:#cfe0e6;font-size:15px}
+  footer .small{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);font-size:14px;color:#bcd3db}
+  footer a.tel{color:#fff;font-weight:600;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+
+  .float{position:fixed;right:18px;bottom:18px;z-index:30;background:#0f7a6b;color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:40px;display:flex;gap:10px;align-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25);font-size:15px}
+  .float:hover{background:#0b5f53}
+  .float svg{width:22px;height:22px}
+
+  @media (max-width:860px){
+    body{font-size:16px}
+    nav.links{display:none}
+    .hero{padding:34px 0 56px}
+    .hero .grid,.split,.loc{grid-template-columns:1fr;gap:34px}
+    .arch{min-height:340px;padding:22px}
+    .tag{left:12px;bottom:12px}
+    .cards{grid-template-columns:1fr}
+    .card .ic{margin-bottom:28px}
+    section{padding:56px 0}
+    .blue{min-height:260px}
+    .score b{font-size:64px}
+    .brand .txt{font-size:21px}
+    .nav .btn.small{padding:9px 14px;font-size:14px}
+  }
+  @media (max-width:420px){
+    .nav .btn.small{display:none}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 24c-5 0-10 5.5-10 10 0 3.6 3 5 6 4.2 1.4-.4 2.6-.8 4-.8s2.6.4 4 .8c3 .8 6-.6 6-4.2 0-4.5-5-10-10-10z"/>
+    <circle cx="11.5" cy="21" r="3.6"/><circle cx="19" cy="12.5" r="3.6"/><circle cx="29" cy="12.5" r="3.6"/><circle cx="36.5" cy="21" r="3.6"/>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<div class="notice">Prévia de proposta, não é o site oficial</div>
+
+<header>
+  <div class="wrap nav">
+    <!-- Para usar o logotipo real: troque o <span class="mark"> por <img src="logo.png" alt="Palace do Pet" height="42"> -->
+    <a class="brand" href="#">
+      <span class="mark"><svg width="22" height="22"><use href="#paw"/></svg></span>
+      <span class="txt">palace <i>do</i> pet<small>COPACABANA</small></span>
+    </a>
+    <nav class="links" aria-label="Principal">
+      <a href="#como-comprar">Como comprar</a>
+      <a href="#produtos">Produtos e serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+    <a class="btn small" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener">Fale com a gente ↗</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding-top:56px">
+    <div class="wrap grid">
+      <div>
+        <div class="eyebrow">Pet shop em Copacabana</div>
+        <h1>Um lugar para quem <em>ama pets.</em></h1>
+        <p class="lead">Conheça a Palace do Pet Copacabana e fale com a nossa loja pelo WhatsApp.</p>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg> Chamar no WhatsApp →</a>
+          <a class="btn ghost" href="#como-comprar">Conheça a loja</a>
+        </div>
+      </div>
+      <div class="arch">
+        <!-- Para usar uma foto: troque este bloco por <img src="foto-loja.jpg" alt="Fachada da Palace do Pet" style="width:100%;height:100%;object-fit:cover;border-radius:260px 260px 10px 10px"> -->
+        <div class="ph">
+          <div><svg><use href="#paw"/></svg><b>ESPAÇO PARA FOTO</b><span>Uma foto especial vem aqui</span></div>
+        </div>
+        <div class="tag"><svg><use href="#paw"/></svg><span>Em Copacabana,<br>pertinho de você.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-comprar">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="eyebrow">Do seu jeito</div>
+          <h2>Como comprar</h2>
+        </div>
+        <p>Escolha a forma que funciona melhor para você e seu pet.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="n">01</span>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3M9 20v-5h6v5"/></svg></div>
+          <h3>Na loja</h3>
+          <p>Venha nos visitar em Copacabana.</p>
+        </article>
+        <article class="card">
+          <span class="n">02</span>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8zM3 8l9 5 9-5M12 13v8"/></svg></div>
+          <h3>Retirada na porta</h3>
+          <p>Combine sua retirada com a loja.</p>
+        </article>
+        <article class="card">
+          <span class="n">03</span>
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+          <h3>Entrega</h3>
+          <p>Consulte as condições pelo WhatsApp.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" style="padding-top:20px">
+    <div class="wrap split">
+      <div class="blue">
+        <!-- Para usar uma foto: troque este bloco por <img src="foto-produtos.jpg" alt="Produtos da loja" style="width:100%;height:100%;object-fit:cover;border-radius:10px"> -->
+        <div class="ph sq">
+          <div><svg><use href="#paw"/></svg><b>ESPAÇO PARA FOTO</b><span>Produtos e detalhes da loja</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow">Para seu companheiro</div>
+        <h2>Produtos e serviços</h2>
+        <p class="lead">Quer saber o que você encontra por aqui? Fale com a gente para conhecer os produtos e serviços disponíveis.</p>
+        <div class="box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7zM9 7a3 3 0 0 1 6 0"/></svg>
+          <span>Em breve: lista de produtos e serviços</span>
+        </div>
+        <a class="tlink" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener">Consultar pelo WhatsApp →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">Prazer, somos a Palace</div>
+        <h2>Feita por empreendedoras, <em>em Copacabana.</em></h2>
+      </div>
+      <div>
+        <svg class="paw"><use href="#paw"/></svg>
+        <p>A Palace do Pet Copacabana se identifica como uma empresa de empreendedoras, no bairro de Copacabana, no Rio de Janeiro.</p>
+        <a class="tlink" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener">Fale com a loja →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="rate">
+    <div class="wrap in">
+      <div>
+        <div class="eyebrow">Avaliação no Google</div>
+        <h2 style="margin:0">Quem conhece, avalia</h2>
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <div class="score"><b>4,6</b><span>234 avaliações no Google</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="localizacao">
+    <div class="wrap loc">
+      <div>
+        <div class="eyebrow">Venha nos encontrar</div>
+        <h2>Estamos em <em>Copacabana.</em></h2>
+        <div class="info">
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <p><b>Endereço</b><span>R. Rodolfo Dantas, 106, Loja A<br>Copacabana, Rio de Janeiro - RJ<br>22020-040</span></p>
+          </div>
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <p><b>Horário</b><span>Fecha às 19h<br>Dias e horários: consulte pelo WhatsApp</span></p>
+          </div>
+        </div>
+        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=R.+Rodolfo+Dantas%2C+106%2C+Loja+A%2C+Copacabana%2C+Rio+de+Janeiro+-+RJ%2C+22020-040" target="_blank" rel="noopener">Como chegar →</a>
+      </div>
+      <div class="map">
+        <iframe title="Mapa da Palace do Pet Copacabana" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=R.%20Rodolfo%20Dantas%2C%20106%2C%20Loja%20A%2C%20Copacabana%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2022020-040&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <a class="brand" href="#">
+          <span class="mark"><svg width="22" height="22"><use href="#paw"/></svg></span>
+          <span class="txt">palace <i>do</i> pet<small>COPACABANA</small></span>
+        </a>
+        <p style="margin-top:14px">Em Copacabana, para você e seu pet.</p>
+      </div>
+      <div>
+        <p style="font-size:12px;letter-spacing:.2em;font-weight:700">ENTRE EM CONTATO</p>
+        <a class="tel" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg> (21) 96753-5228</a>
+      </div>
+    </div>
+    <div class="small">Palace do Pet Copacabana. Prévia de proposta, não é o site oficial.</div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/message/4KBUP4CJ5D5VE1" target="_blank" rel="noopener" aria-label="Fale com a gente pelo WhatsApp"><svg><use href="#wa"/></svg> Fale com a gente</a>
+
+</body>
+</html>
